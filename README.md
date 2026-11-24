@@ -4,7 +4,7 @@ The Dockerfile is the basis of the devcontainer and can be changed to add or rem
 
 The devcontainer contains:
 - pasmo version 0.5.3 (assembler)
-- sjasmplus version 1.24.0 (assembler)
+- sjasmplus version 1.24.1 (assembler)
 - z80asm version 1.8 (assembler)
 - z80dasm version 1.1.6 (disassembler)
 - zmakebas version 1.2b (creates BASIC programs)
@@ -79,9 +79,9 @@ Thanks to the many authors of these wonderful tools and extensions; to think wha
 
 Congratulations to @pleumann on the v1.00 release of PASTA/80! This version changes the binary name from `pasta` to `pasta80` which may break existing scripts and makefiles.
 
-## New additions from v10.0
+## New additions from v11.0
 
-Version 1.00 release of PASTA/80.
+Minor version update for sjasmplus.
 
 ## Install
 
